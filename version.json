@@ -1,8 +1,8 @@
 {
-    "version": "1.0.15",
+    "version": "1.0.16",
     "build": "26100",
-    "url": "https://github.com/BobbyCodes-dev/vibeos-releases/releases/download/v1.0.15/VibeTool_1.0.15.exe",
-    "sha256": "4b11c33a8a27e532201f16f40b324a6432404cd4be28e21170a0d1af1ec291ee",
+    "url": "https://github.com/BobbyCodes-dev/vibeos-releases/releases/download/v1.0.16/VibeTool_1.0.16.exe",
+    "sha256": "b517266c5ebbac94d6f71f436a6c714327d76d154bca5a8dde1688857eaf6ff9",
     "mandatory": false,
-    "changelog": "1.0.15: Fixed WPF-UI Card and CardAction backgrounds/borders after theme application, matched disabled Back/Cancel button styling to the dark theme, equalized First-Run Wizard card heights, and tuned default window height (700px) for laptop displays."
+    "changelog": "1.0.16: New Diagnostics page with a read-only system report and HTML export for techs. Fixed install buttons that always failed (Notepad, Paint, Photos, Calculator, Camera, Snipping Tool, OpenSSH, Nerd Fonts), offers to install winget when missing, and tweaks no longer open a stray Documents window."
 }
