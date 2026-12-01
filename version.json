@@ -1,8 +1,8 @@
 {
-    "version": "1.0.13",
+    "version": "1.0.14",
     "build": "26100",
-    "url": "https://github.com/BobbyCodes-dev/vibeos-releases/releases/download/v1.0.13/VibeTool_1.0.13.exe",
-    "sha256": "867439a53ad0070f5accd5d86ee110d0fbf4bfb7762f890e25f8a40b11e35222",
+    "url": "https://github.com/BobbyCodes-dev/vibeos-releases/releases/download/v1.0.14/VibeTool_1.0.14.exe",
+    "sha256": "b72501e0bcb574f74e74f43b746dfc43228556dcd2d72c4911f0a036fa441453",
     "mandatory": false,
-    "changelog": "1.0.13: Animations toggle now writes MinAnimate as a string so it takes effect. Self-update requires an HTTPS URL and a SHA-256, and handles apostrophes in paths. OneDrive removal also checks SysWOW64 and System32. Discord links removed."
+    "changelog": "1.0.14: Full UI/UX upgrade across the hub. Layered obsidian surfaces and sleek dark scrollbars, clearer button hierarchy, live tweak search and safety/reboot badges, 4-step wizard progress stepper, improved Dev Stack profile wrap layout, and quick select/clear controls on Apps and Debloat."
 }
