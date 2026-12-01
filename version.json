@@ -2,7 +2,7 @@
     "version": "1.0.13",
     "build": "26100",
     "url": "https://github.com/BobbyCodes-dev/vibeos-releases/releases/download/v1.0.13/VibeTool_1.0.13.exe",
-    "sha256": "dc280f092bebdc32353ddf8bdf723892cc0aaac973e04d1020a5c52c0a76cca9",
+    "sha256": "867439a53ad0070f5accd5d86ee110d0fbf4bfb7762f890e25f8a40b11e35222",
     "mandatory": false,
     "changelog": "1.0.13: Animations toggle now writes MinAnimate as a string so it takes effect. Self-update requires an HTTPS URL and a SHA-256, and handles apostrophes in paths. OneDrive removal also checks SysWOW64 and System32. Discord links removed."
 }
