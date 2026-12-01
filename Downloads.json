@@ -1,0 +1,72 @@
+[
+  {
+    "Title": "Visual Studio Code",
+    "Version": "| Version : Latest",
+    "Type": "editor",
+    "Size": "95MB",
+    "Link": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user"
+  },
+  {
+    "Title": "Cursor",
+    "Version": "| Version : Latest",
+    "Type": "editor",
+    "Size": "197MB",
+    "Link": "https://downloads.cursor.com/production/042b3c1a4c53f2c3808067f519fbfc67b72cad8b/win32/x64/user-setup/CursorUserSetup-x64-3.9.16.exe"
+  },
+  {
+    "Title": "Windsurf",
+    "Version": "| Version : Latest",
+    "Type": "editor",
+    "Size": "216MB",
+    "Link": "https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/c46c49e94b4d3f41181204d59809d8f1b2c48d68/WindsurfUserSetup-x64-2.3.15.exe"
+  },
+  {
+    "Title": "Windows Terminal",
+    "Version": "| Version : 1.24",
+    "Type": "term",
+    "Size": "20MB",
+    "Link": "https://github.com/microsoft/terminal/releases/download/v1.24.11911.0/Microsoft.WindowsTerminal_1.24.11911.0_8wekyb3d8bbwe.msixbundle"
+  },
+  {
+    "Title": "PowerShell 7",
+    "Version": "| Version : 7.6.5",
+    "Type": "term",
+    "Size": "105MB",
+    "Link": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-x64.msi"
+  },
+  {
+    "Title": "Git for Windows",
+    "Version": "| Version : 2.55.0.5",
+    "Type": "dev",
+    "Size": "65MB",
+    "Link": "https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.5/Git-2.55.0.5-64-bit.exe"
+  },
+  {
+    "Title": "Node.js LTS (24)",
+    "Version": "| Version : 24.20.0",
+    "Type": "runtime",
+    "Size": "30MB",
+    "Link": "https://nodejs.org/dist/v24.20.0/node-v24.20.0-x64.msi"
+  },
+  {
+    "Title": "Bun",
+    "Version": "| Version : Latest",
+    "Type": "runtime",
+    "Size": "35MB",
+    "Link": "https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip"
+  },
+  {
+    "Title": "Python 3.12",
+    "Version": "| Version : 3.12.10",
+    "Type": "runtime",
+    "Size": "25MB",
+    "Link": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe"
+  },
+  {
+    "Title": "JetBrainsMono Nerd Font",
+    "Version": "| Version : Latest",
+    "Type": "font",
+    "Size": "35MB",
+    "Link": "https://github.com/ryanoasis/nerd-fonts/releases/latest/download/JetBrainsMono.zip"
+  }
+]
