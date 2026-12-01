@@ -1,8 +1,8 @@
 {
-    "version": "1.0.14",
+    "version": "1.0.15",
     "build": "26100",
-    "url": "https://github.com/BobbyCodes-dev/vibeos-releases/releases/download/v1.0.14/VibeTool_1.0.14.exe",
-    "sha256": "b72501e0bcb574f74e74f43b746dfc43228556dcd2d72c4911f0a036fa441453",
+    "url": "https://github.com/BobbyCodes-dev/vibeos-releases/releases/download/v1.0.15/VibeTool_1.0.15.exe",
+    "sha256": "4b11c33a8a27e532201f16f40b324a6432404cd4be28e21170a0d1af1ec291ee",
     "mandatory": false,
-    "changelog": "1.0.14: Full UI/UX upgrade across the hub. Layered obsidian surfaces and sleek dark scrollbars, clearer button hierarchy, live tweak search and safety/reboot badges, 4-step wizard progress stepper, improved Dev Stack profile wrap layout, and quick select/clear controls on Apps and Debloat."
+    "changelog": "1.0.15: Fixed WPF-UI Card and CardAction backgrounds/borders after theme application, matched disabled Back/Cancel button styling to the dark theme, equalized First-Run Wizard card heights, and tuned default window height (700px) for laptop displays."
 }
